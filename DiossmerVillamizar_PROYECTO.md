@@ -5,6 +5,8 @@ Este proyecto consiste en el desarrollo a medida de una aplicación web tipo **c
 
 El sistema permite que un usuario escriba preguntas en una interfaz gráfica propia, envíe las peticiones de forma asíncrona mediante la API nativa `fetch()` hacia la **API REST de Google Gemini**, mantenga el contexto de la conversación multi-turno y visualice las respuestas generadas directamente en pantalla.
 
+**Visualización del proyecto en línea (Vercel):** `https://diossmervillamizarproyecto.vercel.app/`
+
 ---
 
 ## 2. Estructura de Archivos del Proyecto
@@ -126,8 +128,9 @@ Cuando el usuario interactúa con el asistente, el proceso sigue esta secuencia 
 
 ---
 
-## 5. Cómo Ejecutar y Probar el Proyecto
-1. Abre la carpeta del proyecto y sirve los archivos localmente (por ejemplo con `python3 -m http.server 8000` o abriendo `index.html` directamente en el navegador).
-2. Asegúrate de tener configurada una API Key válida de Google AI Studio (`https://aistudio.google.com/apikey`), ya sea en `app.js` o desde el botón **API Key** en la interfaz. *(Nota de seguridad: antes de publicar o entregar el código en repositorios públicos, no dejes tu clave real escrita en el archivo fuente).*
-3. Escribe una consulta o selecciona una sugerencia rápida y verifica en la pestaña **Red (Network)** del navegador la petición `POST` asíncrona y la respuesta dibujada en `#chat-messages`.
+## 5. Cómo Visualizar, Ejecutar y Probar el Proyecto
+1. **Visualización en línea (Vercel):** Ingresa directamente a `https://diossmervillamizarproyecto.vercel.app/` desde cualquier navegador web para ver y probar la aplicación desplegada en producción.
+2. **Ejecución en local (opcional):** Abre la carpeta del proyecto y sirve los archivos localmente (por ejemplo con `python3 -m http.server 8000` o abriendo `index.html` directamente en el navegador).
+3. Asegúrate de tener configurada una API Key válida de Google AI Studio (`https://aistudio.google.com/apikey`), ya sea en `app.js` o desde el botón **API Key** en la interfaz. *(Nota de seguridad: antes de publicar o entregar el código en repositorios públicos, no dejes tu clave real escrita en el archivo fuente).*
+4. Escribe una consulta o selecciona una sugerencia rápida y verifica en la pestaña **Red (Network)** del navegador la petición `POST` asíncrona y la respuesta dibujada en `#chat-messages`.
 
