@@ -6,9 +6,9 @@ const API_KEY = "AQ.Ab8RN6KOb1a6as0Di4uxiHHQuTlnT5zXLvsLhx9O7-FTcjIIsw";
 const API_KEY_PLACEHOLDER = "TU_API_KEY" + "_AQUI";
 const GEMINI_MODELS = [
   "gemini-3.1-flash-lite",
+  "gemini-3.5-flash-lite",
   "gemini-3.6-flash",
-  "gemini-3.8-flash",
-  "gemini-3.5-flash-lite"
+  "gemini-3.8-flash"
 ];
 const STORAGE_KEY = "uneti_gemini_api_key";
 
