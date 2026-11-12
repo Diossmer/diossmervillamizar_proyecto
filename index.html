@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asistente IA · Chatbot a Medida</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="page-wrapper">
+    <main class="chat-card" aria-label="Interfaz de chat con inteligencia artificial">
+      <!-- Encabezado personalizado -->
+      <header class="chat-header">
+        <div class="brand">
+          <div class="brand-avatar" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z" />
+              <path d="M5 17l.9 2.1L8 20l-2.1.9L5 23l-.9-2.1L2 20l2.1-.9L5 17z" />
+            </svg>
+          </div>
+          <div class="brand-info">
+            <h1>Asistente IA Personalizado</h1>
+            <p class="status-line">
+              <span id="status-dot" class="status-dot"></span>
+              <span id="status-text">Listo · Gemini API (fetch)</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button type="button" id="toggle-key-btn" class="icon-btn" title="Configurar API Key">
+            API Key
+          </button>
+          <button type="button" id="clear-btn" class="icon-btn icon-btn--secondary" title="Reiniciar conversación">
+            Limpiar
+          </button>
+        </div>
+      </header>
+
+      <!-- Panel opcional para ingresar la API Key desde la interfaz -->
+      <section id="api-key-panel" class="api-key-panel" hidden>
+        <div class="api-key-content">
+          <label for="api-key-input">
+            <strong>Paso 2 · Tu API Key de Google Gemini</strong>
+            <span>Puedes pegarla aquí (se guarda en este navegador) o directamente en <code>app.js</code>.</span>
+          </label>
+          <div class="api-key-controls">
+            <input type="password" id="api-key-input" placeholder="AIzaSy..." autocomplete="off" spellcheck="false">
+            <button type="button" id="save-key-btn" class="primary-small-btn">Guardar</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- PASO 1: Contenedor (div) donde se dibuja toda la conversación -->
+      <div id="chat-messages" class="chat-messages" role="log" aria-live="polite">
+        <div class="message assistant">
+          <div class="message-meta">Asistente IA</div>
+          <div class="message-bubble">
+            ¡Hola! Soy tu chatbot desarrollado a medida con HTML, CSS y JavaScript puro usando <code>fetch()</code>.
+            Escribe una pregunta abajo para comenzar.
+          </div>
+        </div>
+      </div>
+
+      <!-- Sugerencias rápidas -->
+      <div class="quick-prompts" aria-label="Ejemplos de preguntas">
+        <button type="button" class="chip-btn" data-prompt="Explícame qué es una API REST en 3 líneas.">¿Qué es una API
+          REST?</button>
+        <button type="button" class="chip-btn"
+          data-prompt="Dame un ejemplo corto de cómo funciona fetch() en JavaScript.">Ejemplo de fetch()</button>
+        <button type="button" class="chip-btn"
+          data-prompt="Dame 3 consejos para diseñar una buena interfaz web.">Consejos de diseño web</button>
+      </div>
+
+      <!-- PASO 1: Formulario con textarea/input para escribir y button para enviar -->
+      <form id="chat-form" class="chat-input-area">
+        <textarea id="user-input" rows="1"
+          placeholder="Escribe tu mensaje aquí... (Enter para enviar, Shift+Enter para salto de línea)"
+          aria-label="Escribe tu mensaje" required></textarea>
+        <button type="button" id="send-btn" class="send-btn">
+          <span>Enviar</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 2L11 13" />
+            <path d="M22 2L15 22l-4-9-9-4 20-7z" />
+          </svg>
+        </button>
+      </form>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
