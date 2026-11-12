@@ -83,7 +83,7 @@ Cuando el usuario interactúa con el asistente, el proceso sigue esta secuencia 
    - Extrae el texto generado de `data.candidates[0].content.parts[0].text`.
    - Guarda la respuesta en `conversationHistory` con `role: "model"` para conservar el contexto en futuras preguntas.
    - Elimina el indicador de escritura (`removeTypingIndicator()`).
-   - Formatea y sanitiza el texto mediante `formatMessageHtml(text)` —escapando etiquetas HTML peligrosas para prevenir ataques XSS y convirtiendo bloques de código (` ``` `) y negritas (`**`)— y lo dibuja en `#chat-messages`.
+   - Formatea y sanitiza el texto mediante `formatMessageHtml(text)` —escapando etiquetas HTML peligrosas para prevenir ataques XSS y convirtiendo bloques de código (triple comilla invertida) y negritas (`**`)— y lo dibuja en `#chat-messages`.
 
 7. **Manejo de errores y reinicio (`clearChat`)**:
    - Si todas las llamadas fallan o ocurre un error de red, el bloque `catch` revierte el último turno `"user"` de `conversationHistory` (garantizando la alternancia estricta `user` -> `model`) y muestra un mensaje descriptivo en estilo de error.
